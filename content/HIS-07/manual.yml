@@ -1,0 +1,7 @@
+codigo: "HIS-07"
+titulo: "Laboratorio e Imágenes"
+subtitulo: "Órdenes, agendamiento, toma de muestra o estudio, resultados e informes validados."
+publico: "Personal de laboratorio y de diagnóstico por imágenes."
+version: "0.9"
+estado: "Borrador para revisión. Contenido validado contra el código del sistema; capturas pendientes."
+modulos: ["Órdenes de laboratorio", "Movimientos y resultados", "Cupos", "Ficha Covid", "Atenciones de imágenes", "Informes radiológicos"]

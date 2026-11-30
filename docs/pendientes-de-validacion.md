@@ -69,4 +69,9 @@ Todo lo redactado se verificó leyendo el código del ERP. Estos puntos dependen
 | 63 | HIS-09 §2.3 | El ajuste del monto de cada cargo al cobrar (cobro parcial) se infirió del código; confirmar en pantalla. | Cobrar una cuenta de prueba. |
 | 64 | HIS-09 §4.2 | Las transiciones exactas entre estados del FUA (generado, enviado, observado, pagado, rechazado, anulado) y los botones que aparecen en cada uno. | Recorrer un FUA de prueba. |
 | 65 | HIS-09 §2.2 | *Facturación › Estado de Cuenta* abre la misma pantalla que *Caja › Cuentas*; confirmar si hay diferencias de permisos. | Probar con un perfil de facturación. |
+| 66 | HIS-07 §2.2 | Los campos *Cuenta nueva* y *Agendamiento por* del formulario de movimientos no se documentaron: su significado exacto no se pudo confirmar en el código. | Abrir *Agendar laboratorio*. |
+| 67 | HIS-07 §3 | Las pantallas *Tickets*, *Hospitalizados* y *Reimpresiones* de Imágenes comparten el panel de *Atenciones* con filtros distintos; confirmar columnas propias de cada una. | Capturas reales. |
+| 68 | HIS-11 §3 | El botón *Firmar electrónicamente* no mostró en el código si pide PIN o firma directo; el manual lo describe como «si el sistema lo pide». | Firmar un documento de prueba. |
+| 69 | HIS-11 §5 | La *Auditoría* del HIS muestra fechas en UTC (la del ERP las muestra en hora local): posible mejora del producto. | Comparar con la hora real. |
+| 70 | HIS-11 §2.1 | Los textos de *Digitalización*, *Ficha PDF* y *HC completa* se describieron por sus botones; falta ver el detalle con una historia digitalizada. | Prueba con una historia marcada. |
 
