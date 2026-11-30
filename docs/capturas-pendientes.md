@@ -50,6 +50,11 @@ Generado por `scripts/build.py`. Guardar cada archivo en `content/<manual>/img/`
 | HIS-05 | co-atenciones.png | /app/centro-obstetrico/atenciones | Obstetra (datos de prueba) | Atenciones obstétricas |
 | HIS-05 | est-proceso.png | /app/central-esterilizacion/proceso | Personal de esterilización (datos de prueba) | Proceso de esterilización |
 | HIS-05 | pat-casos.png | /app/anatomia-patologica/casos | Patólogo (datos de prueba) | Casos de patología |
+| HIS-08 | farm-recetas.png | /app/farmacia/recetas | Personal de farmacia (datos de prueba) | Recetas de farmacia |
+| HIS-08 | farm-movimiento.png | /app/farmacia/ingreso-almacen | Personal de almacén (datos de prueba) | Nueva nota de ingreso |
+| HIS-08 | farm-dosis-unitaria.png | /app/farmacia/dosis-unitaria | Personal de farmacia (datos de prueba) | Dosis unitaria |
+| HIS-09 | caja-mi-caja.png | /app/caja/mi-caja | Cajero (datos de prueba) | Mi caja |
+| HIS-09 | sis-fua.png | /app/sis/formato-fua | Personal de seguros (datos de prueba) | Formato FUA |
 | SIG-01 | rrhh-empleados-listado.png | /sigarh/rrhh/empleados | Personal de RR. HH. (datos de prueba) | Listado de empleados |
 | SIG-01 | rrhh-empleado-paso1.png | /sigarh/rrhh/empleados/create | Personal de RR. HH. (datos de prueba) | Alta de empleado, paso Datos personales |
 | SIG-01 | rrhh-especialidades.png | /sigarh/rrhh/especialidades | Personal de RR. HH. (datos de prueba) | Especialidades y subespecialidades |

@@ -63,4 +63,10 @@ Todo lo redactado se verificó leyendo el código del ERP. Estos puntos dependen
 | 57 | HIS-05 §4.4 | Falta verificar si al derivar a cesárea se crea sola la solicitud en Centro Quirúrgico o hay que registrarla a mano. | Probar la derivación con datos de prueba. |
 | 58 | HIS-05 §6.2 | Opciones y obligatoriedad del campo *Autorización* (familiar, fiscal u otra) en las solicitudes de necropsia. | Abrir *Nueva solicitud*. |
 | 59 | HIS-05 §3.2 | Etiquetas exactas de los seis momentos del acto (ingreso a sala, inicio de anestesia, incisión, cierre, fin de anestesia, salida de sala) en pantalla. | Captura real. |
+| 60 | HIS-08 §2.1 | El diálogo *Dispensar por FEFO* se describió por sus textos; falta ver si permite elegir lotes manualmente o solo el más próximo a vencer. | Dispensar una receta de prueba. |
+| 61 | HIS-08 §3.2 | La columna *Destino* solo se pide en transferencias (texto del formulario: *Solo para transferencia*); confirmar el comportamiento en salidas de otro concepto. | Probar una salida de prueba. |
+| 62 | HIS-08 §4.1 | *Medicamentos* se describió como consulta; el panel comparte formulario con los movimientos, confirmar que no permite crear productos. | Captura real. |
+| 63 | HIS-09 §2.3 | El ajuste del monto de cada cargo al cobrar (cobro parcial) se infirió del código; confirmar en pantalla. | Cobrar una cuenta de prueba. |
+| 64 | HIS-09 §4.2 | Las transiciones exactas entre estados del FUA (generado, enviado, observado, pagado, rechazado, anulado) y los botones que aparecen en cada uno. | Recorrer un FUA de prueba. |
+| 65 | HIS-09 §2.2 | *Facturación › Estado de Cuenta* abre la misma pantalla que *Caja › Cuentas*; confirmar si hay diferencias de permisos. | Probar con un perfil de facturación. |
 
