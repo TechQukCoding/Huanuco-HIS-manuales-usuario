@@ -58,9 +58,13 @@ Generado por `scripts/build.py`. Guardar cada archivo en `content/<manual>/img/`
 | HIS-08 | farm-dosis-unitaria.png | /app/farmacia/dosis-unitaria | Personal de farmacia (datos de prueba) | Dosis unitaria |
 | HIS-09 | caja-mi-caja.png | /app/caja/mi-caja | Cajero (datos de prueba) | Mi caja |
 | HIS-09 | sis-fua.png | /app/sis/formato-fua | Personal de seguros (datos de prueba) | Formato FUA |
+| HIS-10 | inf-reporte-medico.png | /app/informes/reporte-medico | Jefatura (datos de prueba) | Reporte por médico |
+| HIS-10 | epi-ficha.png | /app/epidemiologia/ficha-dengue | Médico (datos de prueba) | Ficha epidemiológica |
 | HIS-11 | arch-historias.png | /app/archivo-clinico/historias-clinicas | Personal de archivo (datos de prueba) | Historias clínicas |
 | HIS-11 | firma-bandeja.png | /app/firma-electronica/bandeja | Médico (datos de prueba) | Bandeja de firma |
 | HIS-11 | audit-his.png | /app/auditoria/auditoria | Jefatura (datos de prueba) | Auditoría del hospital |
+| NUT-01 | nut-ficha.png | /app/nutricion/paciente/[id] | Nutricionista (datos de prueba) | Ficha nutricional |
+| NUT-01 | nut-raciones.png | /sigarh/nutricion/raciones | Personal de nutrición (datos de prueba) | Registro de raciones |
 | SIG-01 | rrhh-empleados-listado.png | /sigarh/rrhh/empleados | Personal de RR. HH. (datos de prueba) | Listado de empleados |
 | SIG-01 | rrhh-empleado-paso1.png | /sigarh/rrhh/empleados/create | Personal de RR. HH. (datos de prueba) | Alta de empleado, paso Datos personales |
 | SIG-01 | rrhh-especialidades.png | /sigarh/rrhh/especialidades | Personal de RR. HH. (datos de prueba) | Especialidades y subespecialidades |

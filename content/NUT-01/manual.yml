@@ -1,0 +1,7 @@
+codigo: "NUT-01"
+titulo: "Nutrición y Dietética"
+subtitulo: "Evaluación y dieta del paciente internado, producción de raciones para cocina y control de las raciones del personal."
+publico: "Nutricionistas, personal de cocina y de bienestar del hospital."
+version: "0.9"
+estado: "Borrador para revisión. Contenido validado contra el código del sistema; capturas pendientes."
+modulos: ["Pacientes internados", "Evaluación nutricional", "Prescripción dietética", "Distribución", "Regímenes", "Raciones del personal"]

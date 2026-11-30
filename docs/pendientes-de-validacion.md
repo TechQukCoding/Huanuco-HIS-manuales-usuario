@@ -74,4 +74,10 @@ Todo lo redactado se verificó leyendo el código del ERP. Estos puntos dependen
 | 68 | HIS-11 §3 | El botón *Firmar electrónicamente* no mostró en el código si pide PIN o firma directo; el manual lo describe como «si el sistema lo pide». | Firmar un documento de prueba. |
 | 69 | HIS-11 §5 | La *Auditoría* del HIS muestra fechas en UTC (la del ERP las muestra en hora local): posible mejora del producto. | Comparar con la hora real. |
 | 70 | HIS-11 §2.1 | Los textos de *Digitalización*, *Ficha PDF* y *HC completa* se describieron por sus botones; falta ver el detalle con una historia digitalizada. | Prueba con una historia marcada. |
+| 71 | HIS-10 §2 | *Reportes de Hospitalización*, *Gestión Tickets* y *Visor Colas* se describieron por su subtítulo en pantalla; falta ver sus indicadores y columnas exactas con datos. | Capturas reales. |
+| 72 | HIS-10 §3.1 | Las fichas epidemiológicas piden **códigos largos** del origen y del paciente en vez de un buscador (igual que Servicio Social): posible mejora del producto. | Abrir *Nueva ficha*. |
+| 73 | HIS-10 §4 | No se confirmó qué atenciones entran al *Formato HIS* (todas las firmadas o solo algunas) ni el formato exacto del archivo que recibe la red. | Revisar con estadística del hospital. |
+| 74 | NUT-01 §2.2 | Las opciones exactas de *Vía* (oral, enteral, parenteral, NPO) y de *Tiempos de comida* se tomaron de la lógica del formulario; confirmar etiquetas en pantalla. | Abrir *Prescribir*. |
+| 75 | NUT-01 §4 | Las raciones del personal se describieron por sus pantallas de SIGARH; no se verificó si exigen un perfil especial distinto del de Nutrición. | Probar con un usuario de nutrición. |
+| 76 | NUT-01 §3.1 | Los estados de una ración (programada, entregada, no entregada) y el efecto de *No entregadas…* se infirieron de los botones. | Programar y entregar raciones de prueba. |
 

@@ -1,0 +1,7 @@
+codigo: "HIS-10"
+titulo: "Informes, Epidemiología y Registro HIS"
+subtitulo: "Reportes de gestión, fichas de notificación epidemiológica y envío del registro HIS a la red de salud."
+publico: "Jefaturas, estadística, epidemiología y médicos que notifican."
+version: "0.9"
+estado: "Borrador para revisión. Contenido validado contra el código del sistema; capturas pendientes."
+modulos: ["Informes de gestión", "Fichas epidemiológicas", "Formato HIS", "Registro de la MicroRed"]

@@ -58,7 +58,9 @@ GEN-00 · ERP-01 · SIG-01…04 · HIS-01…11 · NUT-01 (ver `config/manuales.y
 | HIS-09 Caja, Facturación y SIS | Borrador 0.9 · validado contra el código · capturas pendientes |
 | HIS-07 Laboratorio e Imágenes | Borrador 0.9 · validado contra el código · capturas pendientes |
 | HIS-11 Archivo Clínico, Firma y Administración del HIS | Borrador 0.9 · validado contra el código · capturas pendientes |
-| Resto (3 manuales) | Pendiente: HIS-06, HIS-10, NUT-01 |
+| HIS-10 Informes, Epidemiología y Registro HIS | Borrador 0.9 · validado contra el código · capturas pendientes |
+| NUT-01 Nutrición y Dietética | Borrador 0.9 · validado contra el código · capturas pendientes |
+| Resto (1 manual) | Pendiente: HIS-06 |
 
 Capturas por tomar: `docs/capturas-pendientes.md` (se regenera con `build.py`). Cómo tomarlas: `scripts/capturas/README.md`.
 Puntos por confirmar con la app corriendo: `docs/pendientes-de-validacion.md`.
