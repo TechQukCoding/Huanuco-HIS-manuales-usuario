@@ -159,6 +159,10 @@ def capturar(page, fila, destino):
         except PWTimeout:
             avisos.append(f"no se encontró el botón «{texto}»")
     page.wait_for_timeout(CFG.get("pausa_ms", 900))
+    # Si la sesión se perdió, la pantalla es la de ingreso: NO se guarda (antes se guardaba como si fuera la captura).
+    if "login" not in fila["ruta"].lower() and (
+            "login" in page.url.lower() or page.locator('input[type="password"]').count() > 0):
+        return "La sesión se perdió: se mostró la pantalla de ingreso, no la página pedida. No se guardó la imagen."
     destino.parent.mkdir(parents=True, exist_ok=True)
     page.screenshot(path=str(destino), full_page=False)
     if avisos:   # la captura se guardó igual; se marca para que se revise

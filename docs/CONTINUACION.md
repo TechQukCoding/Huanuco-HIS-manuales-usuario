@@ -50,6 +50,7 @@ Los 18 manuales están redactados. No quedan manuales por escribir.
 - **Python 3.11 del usuario:** no repetir el mismo tipo de comillas dentro de un `f"…{…"…"}"`. Probar con 3.11 (`uv run --python 3.11 …`).
 - **Fuente Inter:** no tiene `₂ ′ ⋮ → ⇄ ⌘ −`. Escribir `SO2`, `1 y 5 minutos`, `›`, `-3`. `revisar_pdfs.py` lo detecta.
 - **Páginas casi vacías:** un aviso o una fila final que se desborda. Mover el aviso antes de la tabla o recortar texto.
+- **Una captura marcada `OK` puede ser la pantalla de ingreso** (sesión perdida): ocurrió con 49 capturas de las primeras tandas. Desde ahora `capturar.py` no guarda una imagen si la pantalla es el ingreso, y `python scripts/herramientas/revisar_capturas.py` detecta (y con `--borrar` elimina) las que ya estén mal. Ejecutarlo siempre antes de generar PDF.
 - **Una captura con `AVISO` se guarda igual** (puede ser la pantalla de login): bórrela y repita con `--rehacer`.
 - **No inventar:** si algo no se pudo confirmar en el código, anotarlo en `docs/pendientes-de-validacion.md` y no afirmarlo.
 - **Menús sin tilde en la interfaz** («Creacion de Roles», «Imagenologia», «Hospitalizacion»…): los manuales las escriben con tilde; pendiente un repaso para que coincidan literalmente con la pantalla.
