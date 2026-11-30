@@ -2,4 +2,4 @@
 
 | Manual | Archivo | Resultado |
 |---|---|---|
-| SIG-02 | aprobados-solicitar.png | OK |
+| GEN-00 | gen-perfil-his-firma.png | OK |

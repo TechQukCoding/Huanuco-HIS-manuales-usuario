@@ -161,7 +161,10 @@ def capturar(page, fila, destino):
     page.wait_for_timeout(CFG.get("pausa_ms", 900))
     # Si la sesión se perdió, la pantalla es la de ingreso: NO se guarda (antes se guardaba como si fuera la captura).
     if "login" not in fila["ruta"].lower() and (
-            "login" in page.url.lower() or page.locator('input[type="password"]').count() > 0):
+            "login" in page.url.lower() or (page.locator('input[type="password"]').count() > 0 and
+            page.get_by_role("button", name=re.compile("iniciar sesión|ingresar", re.I)).count() > 0)):
+        # Las páginas de perfil o de detalle de usuario tienen campos de contraseña propios: solo es el ingreso
+        # si además aparece el botón «Iniciar sesión».
         return "La sesión se perdió: se mostró la pantalla de ingreso, no la página pedida. No se guardó la imagen."
     destino.parent.mkdir(parents=True, exist_ok=True)
     page.screenshot(path=str(destino), full_page=False)
