@@ -19,16 +19,13 @@ Manuales de usuario (PDF) del ERP Hospitalario de Techquk (paneles **ERP**, **SI
 
 | Estado | Manuales |
 |---|---|
-| **Redactados (borrador 0.9), 236 págs, en GitHub** | GEN-00, ERP-01, SIG-01, SIG-02, SIG-03, SIG-04, HIS-01, HIS-02, HIS-03, HIS-04, HIS-05 |
-| **Pendientes (7)** | HIS-06, HIS-07, HIS-08, HIS-09, HIS-10, HIS-11, NUT-01 |
+| **Redactados (borrador 0.9), en GitHub** | **Los 18**: GEN-00, ERP-01, SIG-01..04, HIS-01..11 y NUT-01 |
+| **Pendientes** | Ninguno de redacción. Falta lo indicado en la sección 6 |
 
 Todos los manuales hechos tienen **70 figuras** que hoy salen como «CAPTURA PENDIENTE». Las capturas reales las toma el usuario en su equipo con `scripts/capturas/capturar.py` y viven en `content/<MANUAL>/img/` (**pueden no estar subidas a GitHub**: compruebe con `git ls-tree -r origin/main --name-only | grep "/img/"`).
 
-### Orden sugerido para lo pendiente (por impacto)
-HIS-08 Farmacia · HIS-09 Caja, Facturación y SIS · HIS-07 Laboratorio e Imágenes · HIS-11 Archivo Clínico, Firma, Seguridad, General y Auditoría · HIS-10 Informes, Epidemiología y Registro HIS · HIS-06 Servicios especializados · NUT-01 Nutrición (HIS + SIGARH).
-
-### HIS-06 (empezado solo en lectura)
-Pantallas: **Hemodiálisis** (Programa, Agenda de sesiones, Puestos, Indicadores; componentes `HemodialisisPanel` 402 líneas, `HemodialisisPaciente` 299, `HemodialisisSesion` 142), **Banco de Sangre** (Solicitud Transfusional, Movimientos; `BancoSangrePanel` 547), **Medicina Física** (6 pantallas; `MedicinaFisicaPanel` 507) y **Salud Ambiental** (Defunciones; `SaludAmbientalPanel` 194). Backend en `backend/app/hospital/{hemodialisis,banco_sangre,medicina_fisica,salud_ambiental}/`.
+### Redacción
+Los 18 manuales están redactados. No quedan manuales por escribir.
 
 ## 3. Método de trabajo (repetirlo igual)
 1. Listar las pantallas del grupo en `frontend/composables/useHospitalNav.ts` (o `useSigarhNav.ts`) y sus páginas en `frontend/pages/`. Muchas páginas son envoltorios de 4 líneas: el contenido real está en `frontend/components/*Panel*.vue`.
@@ -66,7 +63,7 @@ Guía paso a paso: `docs/GUIA-CAPTURAS.md` y `scripts/capturas/README.md`. Resum
 - Pendiente a mano: `gen-login-erp-mfa-qr.png` y `ce-receta.png` (paso 6 de la atención del médico).
 
 ## 6. Pendientes finales
-1. Redactar los 7 manuales restantes.
+1. ~~Redactar los 7 manuales restantes~~ (hecho).
 2. Subir las capturas del usuario, tomar las faltantes y regenerar los PDF.
 3. Colocar **números de llamada** sobre las capturas (`<span class="pin">` con posiciones en %).
 4. Repaso de coherencia: nombres exactos de menú, glosario único, enlaces entre manuales.

@@ -50,6 +50,9 @@ Generado por `scripts/build.py`. Guardar cada archivo en `content/<manual>/img/`
 | HIS-05 | co-atenciones.png | /app/centro-obstetrico/atenciones | Obstetra (datos de prueba) | Atenciones obstétricas |
 | HIS-05 | est-proceso.png | /app/central-esterilizacion/proceso | Personal de esterilización (datos de prueba) | Proceso de esterilización |
 | HIS-05 | pat-casos.png | /app/anatomia-patologica/casos | Patólogo (datos de prueba) | Casos de patología |
+| HIS-06 | hd-programa.png | /app/hemodialisis/programa | Nefrólogo (datos de prueba) | Programa de hemodiálisis |
+| HIS-06 | bs-movimientos.png | /app/banco-sangre/movimientos | Personal de banco de sangre (datos de prueba) | Banco de sangre |
+| HIS-06 | sa-defunciones.png | /app/salud-ambiental/defunciones | Médico certificador (datos de prueba) | Certificados de defunción |
 | HIS-07 | lab-ordenes.png | /app/laboratorio/ordenes | Personal de laboratorio (datos de prueba) | Órdenes de laboratorio |
 | HIS-07 | lab-movimientos.png | /app/laboratorio/movimientos | Personal de laboratorio (datos de prueba) | Movimientos de laboratorio |
 | HIS-07 | img-atenciones.png | /app/imagenes/atenciones | Técnico de imágenes (datos de prueba) | Atenciones de imágenes |

@@ -80,4 +80,8 @@ Todo lo redactado se verificó leyendo el código del ERP. Estos puntos dependen
 | 74 | NUT-01 §2.2 | Las opciones exactas de *Vía* (oral, enteral, parenteral, NPO) y de *Tiempos de comida* se tomaron de la lógica del formulario; confirmar etiquetas en pantalla. | Abrir *Prescribir*. |
 | 75 | NUT-01 §4 | Las raciones del personal se describieron por sus pantallas de SIGARH; no se verificó si exigen un perfil especial distinto del de Nutrición. | Probar con un usuario de nutrición. |
 | 76 | NUT-01 §3.1 | Los estados de una ración (programada, entregada, no entregada) y el efecto de *No entregadas…* se infirieron de los botones. | Programar y entregar raciones de prueba. |
+| 77 | HIS-06 §4.4 | **Posible mejora del producto**: *Reprogramaciones en bloque* de Medicina Física pide los códigos largos de las sesiones y de la programación destino en vez de selectores. | Abrir la pantalla. |
+| 78 | HIS-06 §5.1 | *Defunciones* pide códigos largos del origen y del paciente (igual que Servicio Social y las fichas epidemiológicas). | Abrir *Nuevo certificado*. |
+| 79 | HIS-06 §3.1 | Las opciones de *Tamizaje* (qué pruebas se registran) y de *Producir componentes* se describieron por sus botones; falta ver los formularios. | Capturas reales. |
+| 80 | HIS-06 §2.4 | Los indicadores concretos de *Hemodiálisis › Indicadores* (solo se vio su descripción). | Captura real con datos. |
 
