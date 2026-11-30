@@ -52,3 +52,14 @@ Imprime la línea `hosp-expediente.png` para `config/capturas.local.yml`. Es seg
 docker exec -e PGPASSWORD=erp_password erp_postgres psql -U erp_user -d his_prueba -c "update sigarh_camas set estado='DISPONIBLE' where id=(select cama_id from hospitalizaciones where numero_hospitalizacion='HOSP-PRUEBA-0001'); delete from hospitalizaciones where numero_hospitalizacion='HOSP-PRUEBA-0001'"
 ```
 
+## Datos de Centro Quirúrgico para la captura de HIS-05 (cirugía)
+Crea (si no existen) un quirófano, una solicitud y una cirugía programada para mañana:
+```
+docker exec -i -e PGPASSWORD=erp_password erp_postgres psql -U erp_user -d his_prueba < scripts\capturas\datos_cirugia_prueba.sql
+```
+Imprime la línea `cq-cirugia.png` para `config/capturas.local.yml`. Es seguro repetirlo.
+
+## Ficha nutricional (NUT-01)
+La pantalla usa el código de la hospitalización de prueba (el mismo del expediente): en `config/capturas.local.yml` añada
+`"nut-ficha.png": "/app/nutricion/paciente/<mismo-código-que-hosp-expediente>"`.
+
