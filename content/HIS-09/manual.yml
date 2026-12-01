@@ -2,6 +2,6 @@ codigo: "HIS-09"
 titulo: "Caja, Facturación y SIS"
 subtitulo: "Turno de caja, cobros y comprobantes, estados de cuenta, catálogos de facturación y formato FUA del SIS."
 publico: "Cajeros, personal de facturación y de seguros del hospital."
-version: "0.9"
-estado: "Borrador para revisión. Contenido validado contra el código del sistema; capturas pendientes."
+version: "1.0"
+estado: "Versión final"
 modulos: ["Mi caja", "Cobro por paciente", "Comprobantes", "Estado de cuenta", "Catálogos de facturación", "Afiliaciones SIS", "Formato FUA"]

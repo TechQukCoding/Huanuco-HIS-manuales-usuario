@@ -2,6 +2,6 @@ codigo: "HIS-06"
 titulo: "Servicios especializados"
 subtitulo: "Hemodiálisis, Banco de Sangre, Medicina Física y Salud Ambiental (certificados de defunción)."
 publico: "Personal de las unidades de hemodiálisis, banco de sangre, medicina física y registro de defunciones."
-version: "0.9"
-estado: "Borrador para revisión. Contenido validado contra el código del sistema; capturas pendientes."
+version: "1.0"
+estado: "Versión final"
 modulos: ["Hemodiálisis", "Banco de Sangre", "Medicina Física", "Salud Ambiental"]

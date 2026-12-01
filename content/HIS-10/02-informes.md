@@ -4,7 +4,7 @@
 
 Ruta: **Informes › Reporte por Médico**. Elija **Desde**, **Hasta** y, si lo desea, un **Médico**.
 
-<figure class="captura"><div class="marco"><img src="img/inf-reporte-medico.png" alt="Reporte por médico" data-ruta="/app/informes/reporte-medico" data-perfil="Jefatura (datos de prueba)"></div>
+<figure class="captura compacta"><div class="marco"><img src="img/inf-reporte-medico.png" alt="Reporte por médico" data-ruta="/app/informes/reporte-medico" data-perfil="Jefatura (datos de prueba)"></div>
 <figcaption>Figura 1. Reporte por médico.</figcaption></figure>
 
 La tabla muestra, por médico: **DNI**, **Citas programadas**, **Atendidas**, **No asistió**, **Canceladas**, **Atenciones firmadas** (con el desglose de consulta externa y emergencia) e **Interconsultas**. Arriba indica cuántos médicos tuvieron actividad en el rango. Si no hubo: *Sin actividad médica registrada en este rango.*

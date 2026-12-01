@@ -15,7 +15,7 @@ Si no hay coincidencias: *No se encontraron atenciones para los filtros seleccio
 
 Ruta: **Consulta Externa › Resultados de Exámenes** (*Laboratorio e imágenes validados de lo que solicitaste*). Cada médico ve aquí **solo los exámenes que él mismo solicitó**, cuando Laboratorio o Imágenes los **validan**.
 
-<figure class="captura"><div class="marco"><img src="img/ce-resultados.png" alt="Resultados de exámenes" data-ruta="/app/consulta-externa/atenciones-medicas/resultados" data-perfil="Médico (datos de prueba)"></div>
+<figure class="captura compacta"><div class="marco"><img src="img/ce-resultados.png" alt="Resultados de exámenes" data-ruta="/app/consulta-externa/atenciones-medicas/resultados" data-perfil="Médico (datos de prueba)"></div>
 <figcaption>Figura 7. Resultados de exámenes validados.</figcaption></figure>
 
 <ol class="pasos">

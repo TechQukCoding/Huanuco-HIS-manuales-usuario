@@ -2,7 +2,7 @@
 
 Ruta: **Firma Electrónica › Bandeja** (*Firma electrónica · Ley N.° 30024 (RENHICE) / Ley N.° 27269*). Reúne los **documentos clínicos que esperan la firma** de quien inició sesión, y deja constancia de cada firma.
 
-<figure class="captura"><div class="marco"><img src="img/firma-bandeja.png" alt="Bandeja de firma" data-ruta="/app/firma-electronica/bandeja" data-perfil="Médico (datos de prueba)"></div>
+<figure class="captura compacta"><div class="marco"><img src="img/firma-bandeja.png" alt="Bandeja de firma" data-ruta="/app/firma-electronica/bandeja" data-perfil="Médico (datos de prueba)"></div>
 <figcaption>Figura 2. Bandeja de firma.</figcaption></figure>
 
 Tiene dos pestañas:

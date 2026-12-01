@@ -2,7 +2,7 @@
 
 Ruta: **Farmacia › Dosis unitaria** (*Despacho diario por cama a partir de las indicaciones de medicamento del expediente de hospitalización*). Entrega a cada paciente internado **solo las dosis del día**.
 
-<figure class="captura"><div class="marco"><img src="img/farm-dosis-unitaria.png" alt="Dosis unitaria" data-ruta="/app/farmacia/dosis-unitaria" data-perfil="Personal de farmacia (datos de prueba)"></div>
+<figure class="captura compacta"><div class="marco"><img src="img/farm-dosis-unitaria.png" alt="Dosis unitaria" data-ruta="/app/farmacia/dosis-unitaria" data-perfil="Personal de farmacia (datos de prueba)"></div>
 <figcaption>Figura 3. Dosis unitaria.</figcaption></figure>
 
 ## 5.1 Despachar

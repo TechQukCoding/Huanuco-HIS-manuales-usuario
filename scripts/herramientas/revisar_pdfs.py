@@ -16,7 +16,7 @@ for carpeta in sorted((RAIZ / "content").iterdir()):
     md = list(carpeta.glob("*.md"))
     sin_glifo = collections.Counter(c for p in md for c in p.read_text(encoding="utf8") if ord(c) > 127 and ord(c) not in cmap)
     figuras = [re.search(r'src="img/([^"]+)"', t).group(1) for p in md
-               for t in re.findall(r'<figure class="captura">.*?</figure>', p.read_text(encoding="utf8"), flags=re.S)
+               for t in re.findall(r'<figure class="captura[^"]*">.*?</figure>', p.read_text(encoding="utf8"), flags=re.S)
                if re.search(r'src="img/([^"]+)"', t)]
     reales = sum((carpeta / "img" / f).exists() for f in figuras)
     pdf = RAIZ / "dist" / (carpeta.name.split("-muestra")[0] + ".pdf")

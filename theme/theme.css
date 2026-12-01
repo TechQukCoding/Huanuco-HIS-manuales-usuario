@@ -84,6 +84,7 @@ figure.captura{margin:3mm 0 4mm;page-break-inside:avoid}
 figure.captura .marco{position:relative;border:.35mm solid var(--line);border-radius:3mm;overflow:hidden;background:#fff;
   box-shadow:0 1mm 4mm rgba(24,25,128,.10)}
 figure.captura img{display:block;width:100%;max-height:92mm;object-fit:contain;background:#fff}
+figure.captura.compacta .marco{width:60%;margin:0 auto}
 figure.captura .pin{position:absolute;width:6mm;height:6mm;margin:-3mm 0 0 -3mm;border-radius:50%;background:var(--violet);
   color:#fff;border:.5mm solid #fff;font:800 8pt/5mm Sora;text-align:center}
 figure.captura .pin.c{background:var(--cyan);color:var(--navy)}

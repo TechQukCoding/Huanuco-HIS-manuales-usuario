@@ -50,7 +50,7 @@ PLANTILLA = Template(r"""<!doctype html><html lang="es"><head><meta charset="utf
   </table>
   <h2>Cómo leer este manual</h2>
   <div class="tarjetas">
-    <div class="tarjeta"><h4>Capturas numeradas</h4><p>Cada círculo de la imagen corresponde al mismo número de la leyenda que la acompaña.</p></div>
+    <div class="tarjeta"><h4>Capturas</h4><p>Cada figura muestra la pantalla descrita. La lista numerada que acompaña a algunas figuras describe sus partes en el orden en que aparecen.</p></div>
     <div class="tarjeta v"><h4>Pasos</h4><p>Los procedimientos se presentan como pasos numerados que puede seguir en el mismo orden.</p></div>
     <div class="tarjeta"><h4>Consejo</h4><p>Recomendaciones para trabajar con mayor rapidez o evitar errores.</p></div>
     <div class="tarjeta v"><h4>Importante</h4><p>Advertencias sobre acciones que no se pueden deshacer o que afectan a otros usuarios.</p></div>
@@ -125,7 +125,13 @@ def construir(carpeta: pathlib.Path):
     out = re.sub(r"<img[^>]*>", resolver, out)
     pdf = ROOT / f"dist/{m['codigo']}.pdf"
     HTML(string=out, base_url=str(ROOT) + "/").write_pdf(pdf)
-    print("OK", pdf.relative_to(ROOT))
+    # Copia para entregar, con un nombre que dice qué manual es: pdf/<CODIGO> - <Título>.pdf
+    entrega = ROOT / "pdf"; entrega.mkdir(exist_ok=True)
+    for viejo in entrega.glob(f"{m['codigo']} - *.pdf"):
+        viejo.unlink()
+    nombre = re.sub(r'[<>:"/\|?*]', "-", f"{m['codigo']} - {m['titulo']}.pdf")
+    (entrega / nombre).write_bytes(pdf.read_bytes())
+    print("OK", pdf.relative_to(ROOT), "->", f"pdf/{nombre}")
 
 def escribir_pendientes():
     L = ["# Capturas pendientes\n", "Generado por `scripts/build.py`. Guardar cada archivo en `content/<manual>/img/`.\n",

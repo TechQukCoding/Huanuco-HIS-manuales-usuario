@@ -49,8 +49,5 @@ El menú de acciones de cada fila permite **Editar** (el empleado queda fijo y n
 - Si la entrada real es más de 12 horas anterior a la programada, también se interpreta como cruce de medianoche (por ejemplo, programado 23:50 y real 00:10 son 20 minutos de tardanza).
 
 !!! tip "Consejo"
-    Mantenga al día los **feriados** y las **tolerancias** (capítulo 3): de ellos depende que la asistencia se calcule correctamente.
-
-!!! note "Nota"
-    Las justificaciones, vacaciones y licencias **aprobadas** marcan la asistencia del período como **Justificado** (capítulos 5 a 7).
+    Mantenga al día los **feriados** y las **tolerancias** (capítulo 3): de ellos depende que la asistencia se calcule correctamente. Además, las justificaciones, vacaciones y licencias **aprobadas** marcan la asistencia del período como **Justificado** (capítulos 5 a 7).
 

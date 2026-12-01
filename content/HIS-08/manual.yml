@@ -2,6 +2,6 @@ codigo: "HIS-08"
 titulo: "Farmacia"
 subtitulo: "Recetas y dispensación, movimientos de almacén y farmacia, ventas, dosis unitaria, preparaciones e informes."
 publico: "Personal de farmacia y de almacén del hospital."
-version: "0.9"
-estado: "Borrador para revisión. Contenido validado contra el código del sistema; capturas pendientes."
+version: "1.0"
+estado: "Versión final"
 modulos: ["Recetas", "Ingresos y salidas", "Venta", "Dosis unitaria", "Farmacotecnia", "Informes y kardex"]

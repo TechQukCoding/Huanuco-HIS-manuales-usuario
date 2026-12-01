@@ -43,24 +43,24 @@ GEN-00 · ERP-01 · SIG-01…04 · HIS-01…11 · NUT-01 (ver `config/manuales.y
 
 | Manual | Estado |
 |---|---|
-| GEN-00 Acceso y uso general | Borrador 0.9 · 18 págs · validado contra el código · capturas pendientes |
-| ERP-01 Administración central | Borrador 0.9 · 21 págs · validado contra el código · capturas pendientes |
-| SIG-04 Mantenimiento y seguridad | Borrador 0.9 · 25 págs · validado contra el código · capturas pendientes |
-| SIG-01 RR. HH. y Movimientos | Borrador 0.9 · 25 págs · validado contra el código · capturas pendientes |
-| SIG-02 Roles de turno | Borrador 0.9 · 20 págs · validado contra el código · capturas pendientes |
-| SIG-03 Infraestructura y configuración | Borrador 0.9 · 21 págs · validado contra el código · capturas pendientes |
-| HIS-01 Admisión, Turnero y Referencias | Borrador 0.9 · 26 págs · validado contra el código · capturas pendientes |
-| HIS-02 Consulta Externa, Telesalud y Procedimientos | Borrador 0.9 · 27 págs · validado contra el código · capturas pendientes |
-| HIS-03 Emergencia | Borrador 0.9 · 16 págs · validado contra el código · capturas pendientes |
-| HIS-04 Hospitalización y Cuidados Intensivos | Borrador 0.9 · 18 págs · validado contra el código · capturas pendientes |
-| HIS-05 Áreas quirúrgicas y de apoyo | Borrador 0.9 · 20 págs · validado contra el código · capturas pendientes |
-| HIS-08 Farmacia | Borrador 0.9 · 14 págs · validado contra el código · capturas pendientes |
-| HIS-09 Caja, Facturación y SIS | Borrador 0.9 · validado contra el código · capturas pendientes |
-| HIS-07 Laboratorio e Imágenes | Borrador 0.9 · validado contra el código · capturas pendientes |
-| HIS-11 Archivo Clínico, Firma y Administración del HIS | Borrador 0.9 · validado contra el código · capturas pendientes |
-| HIS-10 Informes, Epidemiología y Registro HIS | Borrador 0.9 · validado contra el código · capturas pendientes |
-| NUT-01 Nutrición y Dietética | Borrador 0.9 · validado contra el código · capturas pendientes |
-| HIS-06 Servicios especializados | Borrador 0.9 · validado contra el código · capturas pendientes |
+| GEN-00 Acceso y uso general | Versión final 1.0 · 18 págs · capturas reales · PDF en `pdf/` |
+| ERP-01 Administración central | Versión final 1.0 · 21 págs · capturas reales · PDF en `pdf/` |
+| SIG-04 Mantenimiento y seguridad | Versión final 1.0 · 25 págs · capturas reales · PDF en `pdf/` |
+| SIG-01 RR. HH. y Movimientos | Versión final 1.0 · 25 págs · capturas reales · PDF en `pdf/` |
+| SIG-02 Roles de turno | Versión final 1.0 · 20 págs · capturas reales · PDF en `pdf/` |
+| SIG-03 Infraestructura y configuración | Versión final 1.0 · 21 págs · capturas reales · PDF en `pdf/` |
+| HIS-01 Admisión, Turnero y Referencias | Versión final 1.0 · 27 págs · capturas reales · PDF en `pdf/` |
+| HIS-02 Consulta Externa, Telesalud y Procedimientos | Versión final 1.0 · 25 págs · capturas reales · PDF en `pdf/` |
+| HIS-03 Emergencia | Versión final 1.0 · 16 págs · capturas reales · PDF en `pdf/` |
+| HIS-04 Hospitalización y Cuidados Intensivos | Versión final 1.0 · 17 págs · capturas reales · PDF en `pdf/` |
+| HIS-05 Áreas quirúrgicas y de apoyo | Versión final 1.0 · 20 págs · capturas reales · PDF en `pdf/` |
+| HIS-08 Farmacia | Versión final 1.0 · 11 págs · capturas reales · PDF en `pdf/` |
+| HIS-09 Caja, Facturación y SIS | Versión final 1.0 · 11 págs · capturas reales · PDF en `pdf/` |
+| HIS-07 Laboratorio e Imágenes | Versión final 1.0 · 11 págs · capturas reales · PDF en `pdf/` |
+| HIS-11 Archivo Clínico, Firma y Administración del HIS | Versión final 1.0 · 11 págs · capturas reales · PDF en `pdf/` |
+| HIS-10 Informes, Epidemiología y Registro HIS | Versión final 1.0 · 11 págs · capturas reales · PDF en `pdf/` |
+| NUT-01 Nutrición y Dietética | Versión final 1.0 · 11 págs · capturas reales · PDF en `pdf/` |
+| HIS-06 Servicios especializados | Versión final 1.0 · 15 págs · capturas reales · PDF en `pdf/` |
 
 **Los 18 manuales están redactados (borrador 0.9).** Falta: capturas restantes, números de llamada, revisión con la aplicación y PDF finales.
 

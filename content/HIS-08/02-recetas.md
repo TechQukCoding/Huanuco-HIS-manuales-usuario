@@ -2,7 +2,7 @@
 
 Ruta: **Farmacia › Recetas** (*Recetas emitidas y dispensación por FEFO*). Aquí se entregan los medicamentos que el médico recetó.
 
-<figure class="captura"><div class="marco"><img src="img/farm-recetas.png" alt="Recetas de farmacia" data-ruta="/app/farmacia/recetas" data-perfil="Personal de farmacia (datos de prueba)"></div>
+<figure class="captura compacta"><div class="marco"><img src="img/farm-recetas.png" alt="Recetas de farmacia" data-ruta="/app/farmacia/recetas" data-perfil="Personal de farmacia (datos de prueba)"></div>
 <figcaption>Figura 1. Recetas emitidas.</figcaption></figure>
 
 - **Filtros:** **Almacén / farmacia**, **Fecha desde**, **Fecha hasta** y **Buscar**.
